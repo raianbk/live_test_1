@@ -48,8 +48,16 @@ class _HomeScreenState extends State<HomeScreen> {
                 final r = recipes[index];
 
                 return ListTile(
-                  title: Text(r.title),
-                  subtitle: Text(r.description),
+                  title: Text(
+                    r.title,
+                    style: Theme.of(context).textTheme.titleMedium,
+                  ),
+                  subtitle: Text(
+                    r.description,
+                    style: Theme.of(
+                      context,
+                    ).textTheme.bodyMedium?.copyWith(color: Colors.grey),
+                  ),
                   leading: Icon(Icons.fastfood),
                 );
               },
